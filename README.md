@@ -1,4 +1,4 @@
-# 24P31A0573_DriveReady_OPC_2026-
+# 24p31a1231_DriveReady_OPC_2026
 This repository documents my learning journey in the Drive Ready AI Agents Training Program conducted by the Department of Technical Training, Aditya University.
 - Understand AI Agents and their real-world applications.
 - Develop practical AI-powered solutions.
@@ -11,8 +11,8 @@ Each day's folder contains:
 - Implementation details
 - Execution instructions
 - Learning outcomes
-- Name: Arava Satya Sumanth
-- Roll Number: 24P31A0573
-- Department: Computer Science and Engineering
+- Name: Mallipudi Umesh Naga Chowdary 
+- Roll Number: 24p31a1231
+- Department: information technology 
 - College: Aditya College of Engineering and Technology
 Learn. Build. Implement. Grow.
